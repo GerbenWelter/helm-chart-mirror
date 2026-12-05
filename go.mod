@@ -1,6 +1,6 @@
 module helm-chart-mirror
 
-go 1.27.0
+go 1.27.4
 
 require (
 	github.com/mikefarah/yq/v4 v4.53.6
